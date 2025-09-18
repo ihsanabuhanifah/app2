@@ -26,8 +26,7 @@ export class Payment {
   })
   status: PaymentStatus;
 
-  @Column({ nullable: true })
-  transactionId: string;
+ 
 
   @Column({ nullable: true })
   failureReason: string;

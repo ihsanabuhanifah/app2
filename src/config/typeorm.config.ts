@@ -1,6 +1,6 @@
 import { TypeOrmModuleOptions } from '@nestjs/typeorm';
-import { Latihan } from 'src/latihan/latihan.entity';
-// import { Auth } from '../auth-service.entity';
+import { Payment } from 'src/app/payment/payment.entity';
+
 export const typeOrmConfig: TypeOrmModuleOptions = {
   type: 'mysql',
   host: process.env.DB_HOST,
@@ -8,7 +8,7 @@ export const typeOrmConfig: TypeOrmModuleOptions = {
   username: process.env.DB_USERNAME, 
   password: process.env.DB_PASSWORD, 
   database: process.env.DB_DATABASE,
-  entities: [Latihan],
+  entities: [Payment],
   synchronize: true,
   logging: true,
 };
